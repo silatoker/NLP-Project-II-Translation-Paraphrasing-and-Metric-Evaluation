@@ -1,0 +1,312 @@
+﻿id;temperature;source;reference;prediction;BLEU;METEOR;chrF
+1;0.2;I have to go to sleep.;Yatmaya gitmek zorundayım.;Gidemem, uyumam gerekiyor.;10.68;12.2;13.32
+2;0.2;Tom didn't seem to remember where Mary lived.;Tom Mary'nin nerede yaşadığını hatırlıyor gibi görünmüyordu.;Tom görünüşe göre Mary'yi kim olduğu hakkında unutmamış gibi görünüyordu.;4.93;36.12;34.52
+3;0.2;Are you the new teacher?;Sen yeni öğretmen misin?;Yeni öğretmen misin?;46.31;80.99;80.83
+4;0.2;I haven't heard from them.;Onlardan haber almadım.;Onlardan haberim yok.;19.0;25.0;59.25
+5;0.2;Tom kept his distance.;Tom yüz vermedi.;Tom uzak tuttu.;19.0;25.0;10.06
+6;0.2;Do you think you'll be able to drive a car when you are eighty years old?;Seksen yaşındayken araba kullanabileceğini düşünüyor musun?;Sokak arabaya sahip olacağın 80 yaşındaysanız, bunu yapabileceksin diye düşünüyorsun musun?;6.18;24.67;45.62
+7;0.2;We were all scared shitless.;Hepimizin korkudan ödü patladı.;Bize tümüyle kuyum kuyum oldu.;8.12;9.8;9.1
+8;0.2;I think you should tell Tom that you love him.;Onu sevdiğini Tom'a söylemen gerektiğini düşünüyorum.;İnanıyorum ki, sen Tom'a sevinçten ölmemiş olduğunun hakkında söylersen iyi olur.;3.67;39.06;29.15
+9;0.2;Tom shouldn't say things like that to Mary.;Tom Mary'ye öyle şeyler söylememeli.;Tom Mary'ye böyle şeyleri söylememelidir.;17.97;60.5;76.85
+10;0.2;Would you like to see them?;Onları görmek ister misiniz?;Onları görmek ister misiniz?;100.0;99.6;100.0
+11;0.2;We never told anybody about what happened.;Neler olduğunu hiç kimseye söylemedik.;Bize nasil oldu hakkında kimseyle biri bizzat söylenmedi.;4.77;7.94;31.02
+12;0.2;This is a lot harder than I thought it would be.;Bu düşündüğümden daha zor;Bu daha zannedigim kadar zordur.;9.65;23.81;23.95
+13;0.2;If you want that, you can have it.;İstiyorsan ona sahip olabilirsin.;Eğer isteyiyorsanız, alabilirsiniz.;10.68;10.0;45.41
+14;0.2;He lived in Iceland very long.;Uzun süre İzlanda'da yaşadı.;O İskoçya çok uzun bir süre yaşadı.;12.22;44.45;30.88
+15;0.2;Why did you want to buy them?;Neden onları satın almak istedin?;Neden onları almak istedin?;40.94;82.03;73.94
+16;0.2;May I use your dictionary?;Sözlüğünü kullanabilir miyim?;Köyümüzün sözlüğüne kullanabilir miyim?;39.76;71.82;76.1
+17;0.2;Tom knew better than to say such a thing.;Tom böyle bir şeyi söylemekten daha iyisini biliyordu.;Tom, böyle bir şey söylemesi daha iyi knew.;10.55;40.88;45.83
+18;0.2;Tom didn't show up for the appointment.;Tom randevuya gelmedi.;Tom evlenmedi for the odam.;9.65;23.81;21.68
+19;0.2;That is a beautiful place.;Orası güzel bir yerdir.;Orada güzel bir yer.;23.64;51.11;57.75
+20;0.2;Tom is kind and generous.;Tom nazik ve cömerttir.;Tom iskind ve bağışık.;14.06;30.0;12.86
+21;0.2;Tom is learning how to defend himself.;Tom kendini nasıl savunacağını öğreniyor.;Tom kendi korunmasına nasıl öğrendiğini öğreniyor.;15.62;51.74;49.35
+22;0.2;Did you paint this?;Bunu boyadın mı?;"Öldünüz bu?
+
+Turkish translation:
+Öldünüz bu?";4.77;11.11;7.89
+23;0.2;I suggested that we go fishing.;Balık tutmaya gitmemizi önerdim.;Suggestion ettiğimiz fishing yapmak.;10.68;10.0;15.26
+24;0.2;Tom has lots of time.;Tom'un çok zamanı var.;Tom çok zaman var.;23.64;46.42;49.69
+25;0.2;He whose two days are equal, is a loser.;İki günü eşit olan zarardadır.;Kendi iki gününün eşit olan, kaybedici.;12.22;41.22;37.51
+26;0.2;That can't be denied.;Bu inkâr edilemez.;Bunu reddetme olamaz.;15.97;12.5;18.53
+27;0.2;This is no place for me! I was not born for work.;Burası bana göre değil! Ben çalışmak için doğmadım.;Burada değilim! Çalışmada doğdum.;4.96;10.42;26.25
+28;0.2;A boy was giving out newspapers in the rain.;Bir çocuk, yağmur altında gazeteleri dağıtıyordu.;Bir erkek çocuk itaatsizlik içinde newspaper dağılıyordu.;7.27;18.75;28.64
+29;0.2;We need to be very quiet.;Çok sessiz olmalıyız.;İyice kalmamız gerekiyor.;15.97;12.5;13.74
+30;0.2;Tom does everything we tell him to do.;Tom ona yapmasını söylediğimiz her şeyi yapar.;Tom her şeyi yapar, söylediğimizi yapar.;25.85;55.75;60.12
+31;0.2;When do you finish work?;Ne zaman çalışmanı bitirirsin?;Ne zaman işten çıkarsın?;23.64;51.11;28.65
+32;0.2;This is how it has always been.;Bu her zaman olduğu gibi.;Bu şekilde oldu.;11.52;17.24;14.14
+33;0.2;I wasn't aggressive enough.;Yeterince agresif değildim.;İlgili olan ben fazla sop olmayışını gösteriyordum.;5.52;11.36;14.62
+34;0.2;You were loved by this person because of your wealth.;Servetinden dolayı bu kişi tarafından sevildin.;Bu kişiden senin mal olgunluğuna bağlıydi.;6.57;14.29;19.02
+35;0.2;This is the job you've been waiting for.;Bu beklediğin iş.;Bu senin beklediğin işsin.;14.06;36.59;71.01
+36;0.2;The train is ten minutes late.;Tren on dakika gecikti.;Trainın on dakika geç kaldığı.;17.97;50.11;49.75
+37;0.2;Tom looks like he really needs a holiday.;Tom'un gerçekten bir tatile ihtiyacı var gibi görünüyor.;Tom gibi görünüyorsa, gerçekten bir holidays gerekiyor gibi görünüyor.;17.54;51.14;50.14
+38;0.2;How many are there in your party, sir?;Partinizde kaç kişi var, efendim?;Kaç kişi parti sizinle?;8.52;37.58;25.08
+39;0.2;The fish Tom caught this afternoon was a trout.;Tom'un öğleden sonra yakaladığı balık bir alabalıktı.;Tom'un今天下午钓到的鱼是鳟鱼。;0.0;19.95;8.87
+40;0.2;I usually watch TV in the evening.;Genellikle akşamları TV izlerim.;Geceya geldiğimizde usually TV izliyorum.;9.65;19.61;20.65
+41;0.2;The company stands for free trade.;Şirket serbest ticaret anlamına gelir.;Şirket özeli serbest ithalat standartıdır.;10.68;25.0;37.39
+42;0.2;Tom just packed up and left.;Tom sadece valizini topladı ve gitti.;Tom sadece pack edip ayrıldı.;15.21;37.04;28.31
+43;0.2;What is Tom eating?;Tom ne yiyor?;Tom a吃什么了？;18.39;12.82;10.13
+44;0.2;We've already hired a lawyer.;Biz zaten bir avukat tuttuk.;We've already hired a lawyer.;8.12;8.06;6.23
+45;0.2;Tom was a desperate fanatic.;Tom umutsuz bir fanatikti.;Tom was a desperate fanatic.;9.65;19.61;23.65
+46;0.2;Tom's dog attacked Mary.;Tom'un köpeği Mary'ye saldırdı.;Tom'un köpeği Mary'e vurdu.;23.64;76.87;61.59
+47;0.2;I don't want you to tell her.;Ona söylemeni istemiyorum.;Ona söylemeyi istemem.;19.0;25.0;55.04
+48;0.2;I'm old enough to be your grandfather.;Senin deden olacak yaştayım.;Yaşım size bir babağın yaşına yetecek kadar büyük.;4.77;9.26;14.7
+49;0.2;What do you think we can do to help Tom?;Tom'a yardım etmek için ne yapabileceğimizi düşünüyorsun?;Ne oluruz da Tom'a nasıl yardımcı olabilirim?;6.57;44.6;21.41
+50;0.2;I would've let Tom do it.;Tom'un bunu yapmasına izin verecektim.;Tom'u yapmamış olurdum.;9.69;32.76;23.34
+51;0.2;Tom wants you to wait for Mary.;Tom Mary'yi beklemeni istiyor.;Tom sormuş oluyor ki Mary için sen beklesin.;5.67;20.83;28.44
+52;0.2;Tell me what you told him.;Bana ona söylediğini söyle.;Sen ona söylediğinizi belirt.;12.7;20.0;54.95
+53;0.2;I am jumping for joy.;Mutluluktan zıplıyorum.;İyimser oldum.;27.52;16.67;8.43
+54;0.2;All right, let's just forget it.;Pekala, sadece onu unutalım.;Tamam, sadece unutalım.;24.74;63.56;51.14
+55;0.2;Colm is the guy who I thought saw me.;Colm beni gördüğünü düşündüğüm adamdır.;Colm kişi beni sawacağını düşündüğüm kişi.;9.29;32.79;35.11
+56;0.2;Tom flew to Australia last Monday.;Tom geçen pazartesi Avustralya'ya uçtu.;Tom Pazar günü Avustralya'a uçtu.;17.97;55.75;46.95
+57;0.2;I didn't actually want to do it that way.;Aslında onu bu şekilde yapmak istemedim.;Aşağıydi, o şekilde yapmamı istememiştim.;7.81;14.29;44.8
+58;0.2;She loves listening to classical music.;O klasik müzik dinlemeyi seviyor.;O klassik müziği dinlemek爱好 ediyor.;9.65;16.67;52.33
+59;0.2;I want to say goodbye to my mother and my family.;Anneme ve aileme hoşçakal demek istiyorum.;A母亲_familyı saygılı olarak bırakmamı isterim.;5.52;7.25;12.43
+60;0.2;I wish it was easier.;Keşke kolay olsaydı.;Wish it was easier.;10.68;12.2;5.68
+61;0.2;Did you phone me?;Bana telefon ettin mi?;Numaramı mı?;14.13;10.42;3.83
+62;0.2;You're a good person.;Siz iyi bir insansınız.;Sen bir iyi insanısın.;14.06;30.0;35.53
+63;0.2;I know who stole your truck.;Senin kamyonunu kimin çaldığını biliyorum.;Buzuz arabanı yakaladım.;9.69;8.62;9.65
+64;0.2;The ship was sailing at full speed.;Yelkenli gemi tam hızda yol alıyordu.;Kızılordan full hızda yolculuk yapıyordu.;8.17;14.49;35.8
+65;0.2;Tom is going to tell us what we need to know.;Tom, bilmemiz gereken şeyi bize söyleyecek.;Tom, bize ne yapmalıyız hakkında anlatacağız.;13.13;39.45;18.79
+66;0.2;Have you seen this yet?;Bunu görmüş müydün?;Bu şeyi seeni?;15.97;12.5;7.36
+67;0.2;It is dangerous to drink too much.;Çok fazla içmek tehlikelidir.;Çok çok içmek tehlikeli.;14.06;30.0;55.61
+68;0.2;Tom wears his heart on his sleeve.;Tom açık kalplidir.;Tom kendi kalbini burnuna takıyor.;9.65;23.81;19.18
+69;0.2;I tried to hide.;Gizlenmeyi denedim.;Onu saklayabilmek için çabaladım.;10.68;15.62;11.52
+70;0.2;It was an exciting story and he told it well.;Heyecan verici bir hikayeydi ve o onu iyi anlattı.;İçin heyecan verici bir fikir ve hepsiyle anlattı.;12.76;56.82;50.61
+71;0.2;The argument is severely flawed.;Argüman ciddi şekilde kusurludur.;Argüman çok aşırı bir hatalı.;9.65;19.61;20.66
+72;0.2;"""If I didn't win, our country was finished.""""""";"""Eğer kazanmasaydım, ülkemiz mahvolacaktı.""""""";"""Akram etmeden ülke kapandı.""";9.47;7.25;13.94
+73;0.2;Dan paid Linda a visit at her office.;Dan Linda'ya ofisinde bir ziyarette bulundu.;Dan, Linda'in ofisinde ziyaret etti.;8.64;41.33;44.14
+74;0.2;If I'd known that Tom was in the hospital, I'd have visited him.;Tom'un hastanede olduğunu bilseydim onu ​​ziyaret ederdim.;Eğer Tomun hastanede olduğunu bilmek bile edersem, ona ziyaret etmemiyeceği için ziyaret etmiş olurdum.;5.41;27.45;52.4
+75;0.2;Tom doesn't think Mary is at home.;Tom Mary'nin evde olduğunu düşünmüyor.;Tom düşünmüyorki Mary eve değil olduğunu.;8.64;25.32;52.16
+76;0.2;Tom sat in the shade.;Tom gölgede oturdu.;Tom karanlıkta oturdu.;35.36;63.89;35.75
+77;0.2;Where was the princess imprisoned?;Prenses nerede hapsedildi?;Kralisinin kızı nerede saklandı?;12.7;24.39;22.43
+78;0.2;I boarded the plane.;Ben uçağa bindim.;İlyanoktadım.;18.39;13.16;8.07
+79;0.2;Did you see him go aboard?;Onun gemiye binişini gördün mü?;Onu kapının arkasına gittiğini saw mı?;6.57;8.2;12.59
+80;0.2;The first day of the year began with noise.;Yılın ilk günü gürültü ile başladı.;Yılın ilk günün bir sonuna kadar sesle başladı.;13.49;52.08;58.19
+81;0.2;Tom seems to like the brandy.;Tom brendiden hoşlanıyor gibi görünüyor.;Tom görünüyorsa brandya seviyor.;10.4;16.95;32.8
+82;0.2;Tom slept on the inflatable mattress.;Tom şişme yatak üzerinde uyudu.;Tom inflatif matras üzerinde uyundu.;10.68;25.0;43.95
+83;0.2;We cannot go into the studio.;Biz stüdyoya gidemeyiz.;Studio'ya giremiyoruz.;19.72;12.2;18.79
+84;0.2;Tom wrote a book on that subject.;Tom bu konuda bir kitap yazdı.;Tom, o konuda bir kitap yazdı.;54.11;82.94;81.76
+85;0.2;This is beautiful, and that is also beautiful.;Bu güzel ve o da güzel.;Bu güzel, o da güzel.;48.89;84.13;70.26
+86;0.2;The shopkeeper urged me to buy it.;Satıcı onu almam için ısrar etti.;İşçi beni satmamdan elde etmeyi teşvik etti.;11.04;26.41;18.85
+87;0.2;There's no cure for death.;Ölüme çare yok.;Hayat için tedavi yok.;21.36;45.73;16.23
+88;0.2;We don't even know where Tom is.;Tom'un nerede olduğunu bile bilmiyoruz.;Onu bile bulamıyoruz.;11.52;13.16;28.29
+89;0.2;May I draw the curtains?;Perdeleri çekebilir miyim?;May I draw the curtains?;8.12;11.9;5.03
+90;0.2;Don't go over there.;Oraya gitmeyin.;Don't go there.;15.97;15.15;7.25
+91;0.2;According to the Bible, the pelican fed its chicks with its own blood.;İncil'e göre, pelikan civcivlerini kendi kanıyla besledi.;Bible'te, pençel saygısının kocakarılarını kendi kanıyla beslediğini söyleniyor.;9.98;33.51;42.35
+92;0.2;I was trying to get Tom to help us.;Ben Tom'u bize yardım ettirmeye çalışıyordum.;Çalışmaya çalışıyordum Tom'a yardım etmek için.;8.64;41.33;46.79
+93;0.2;Shouldn't Tom be in Boston this week?;Tom'un bu hafta Boston'da olmaması mı gerek?;Tom Boston'ta bu hafta olmalı değil mi?;12.22;43.31;37.68
+94;0.2;Do you plan on going swimming with us this afternoon?;Bu öğleden sonra bizimle yüzmeye gitmeyi planlıyor musun?;Uşaklarım ile bugün öğleninde gömlekten çıkaracağımızı düşünüyorsun?;4.87;5.62;19.29
+95;0.2;My radio is broken.;Radyom bozuk.;Radio benim bozuldu.;15.97;16.13;31.87
+96;0.2;The statement is not wholly true.;İfade tamamen gerçek değil.;Değil de ifade tümü doğru değil.;13.13;36.06;28.82
+97;0.2;Where is my umbrella?;Şemsiyem nerede?;"Amaçım kim?
+
+Türkçe çevirisi:
+Amaçım kim?";4.77;13.89;7.94
+98;0.2;I bet Tom could help you do that.;Tom'un bunu yapmana yardım edebileceğinden eminim.;Aramızda Tome'nin buna yardım etme yeteneği varmış gibi bulacaksın.;4.99;16.13;31.85
+99;0.2;It looks like Tom isn't going to help us.;Tom bize yardım etmeyecek gibi görünüyor.;Gözler önüne bakılırsa, Tom bizlere yapmayacağını gibi olacak.;5.52;20.55;23.61
+100;0.2;President Polk was old, tired and in poor health.;Başkan Polk yaşlı, yorgun ve hastaydı.;Polk başbakanı yaşlı, yorgun ve kötü sağlığıyla geliştik.;29.07;68.6;45.86
+1;0.8;I have to go to sleep.;Yatmaya gitmek zorundayım.;Needir uyumak gerekim.;15.97;12.5;11.62
+2;0.8;Tom didn't seem to remember where Mary lived.;Tom Mary'nin nerede yaşadığını hatırlıyor gibi görünmüyordu.;Tom görünüşününde Mary'yi nerede bulunduğuna dair birşey hatırlamıyor gibi görünüyordu.;5.3;41.4;48.8
+3;0.8;Are you the new teacher?;Sen yeni öğretmen misin?;Yeni öğretmen misin?;46.31;80.99;80.83
+4;0.8;I haven't heard from them.;Onlardan haber almadım.;Onlardan haberim yok.;19.0;25.0;59.25
+5;0.8;Tom kept his distance.;Tom yüz vermedi.;Tom uzak kalmaya devam etti.;9.65;23.81;18.14
+6;0.8;Do you think you'll be able to drive a car when you are eighty years old?;Seksen yaşındayken araba kullanabileceğini düşünüyor musun?;Noktalanmış mı olursanız otomobile sahip olabilirsiniz mı yaşaaksınız?;4.77;6.94;16.6
+7;0.8;We were all scared shitless.;Hepimizin korkudan ödü patladı.;Bize hafif bir kuşak bile korkmuşuz.;6.57;9.62;14.29
+8;0.8;I think you should tell Tom that you love him.;Onu sevdiğini Tom'a söylemen gerektiğini düşünüyorum.;Kendinize söylemelisiniz, Tom'a aşğuluk ettiğinizi söylesin.;6.57;41.21;30.16
+9;0.8;Tom shouldn't say things like that to Mary.;Tom Mary'ye öyle şeyler söylememeli.;Tom Mary'a böyle şeyleri söylememelidir.;9.65;46.88;70.73
+10;0.8;Would you like to see them?;Onları görmek ister misiniz?;Onları görmek ister misiniz?;100.0;99.6;100.0
+11;0.8;We never told anybody about what happened.;Neler olduğunu hiç kimseye söylemedik.;Herkesi hakkında olduğunuz olayı belli etmedik.;6.57;8.2;34.26
+12;0.8;This is a lot harder than I thought it would be.;Bu düşündüğümden daha zor;Bu daha zannedigim kadar zordur.;9.65;23.81;23.95
+13;0.8;If you want that, you can have it.;İstiyorsan ona sahip olabilirsin.;Eğer istediğiniz, alabilirsiniz.;10.68;10.0;32.01
+14;0.8;He lived in Iceland very long.;Uzun süre İzlanda'da yaşadı.;Onu İsvikta çok uzun bir süre yaşadı.;12.22;44.45;31.02
+15;0.8;Why did you want to buy them?;Neden onları satın almak istedin?;Neden onları almak istedin?;40.94;82.03;73.94
+16;0.8;May I use your dictionary?;Sözlüğünü kullanabilir miyim?;Kaçak kullanabileceğimiz sözlükü?;15.97;12.5;41.01
+17;0.8;Tom knew better than to say such a thing.;Tom böyle bir şeyi söylemekten daha iyisini biliyordu.;Tom, böyle bir şey söylemesi daha iyi olurdu.;10.55;40.88;48.44
+18;0.8;Tom didn't show up for the appointment.;Tom randevuya gelmedi.;Tom hasta beklemeyi görmedi.;12.7;24.39;24.04
+19;0.8;That is a beautiful place.;Orası güzel bir yerdir.;Yeşil bir yer.;14.79;20.41;31.15
+20;0.8;Tom is kind and generous.;Tom nazik ve cömerttir.;Tom iskind ve tavşanlı.;14.06;30.0;13.56
+21;0.8;Tom is learning how to defend himself.;Tom kendini nasıl savunacağını öğreniyor.;Tom kendi korunmasına nasıl öğrendiğini öğreniyor.;15.62;51.74;49.35
+22;0.8;Did you paint this?;Bunu boyadın mı?;Keşfedin mi?;19.72;12.82;6.32
+23;0.8;I suggested that we go fishing.;Balık tutmaya gitmemizi önerdim.;Suggestion edip kedemişiz fishing yapalım.;8.12;9.8;17.55
+24;0.8;Tom has lots of time.;Tom'un çok zamanı var.;Tom çok zaman var.;23.64;46.42;49.69
+25;0.8;He whose two days are equal, is a loser.;İki günü eşit olan zarardadır.;Kendisi iki gününün eşit olduğunu olan, kaybeden.;6.27;23.81;31.74
+26;0.8;That can't be denied.;Bu inkâr edilemez.;Belirtmez Dongu;0.0;0.0;14.19
+27;0.8;This is no place for me! I was not born for work.;Burası bana göre değil! Ben çalışmak için doğmadım.;Bu yerim değildir! Çalışmada doğmusumdum.;5.09;10.31;25.33
+28;0.8;A boy was giving out newspapers in the rain.;Bir çocuk, yağmur altında gazeteleri dağıtıyordu.;Bir erkek çocuk itir fibenin içinde newspapers dağıtıyor.;6.27;18.52;27.85
+29;0.8;We need to be very quiet.;Çok sessiz olmalıyız.;"Özür dilerim, sadece çeviri işlemi yerine bir Türkçe cümleyi veriyorum. İngilizce cümle: ""We need to be very quiet."" Türkçe çevirisi: ""Çok sessiz olmak için gereksinimimiz var."" şeklinde ifade edilebilir, ancak tam çevirisi sadece: ""Özür dilerim, sadece çeviri işlemi yerine bir Türkçe cümleyi veriyorum."" olacaktır.";1.32;27.19;16.77
+30;0.8;Tom does everything we tell him to do.;Tom ona yapmasını söylediğimiz her şeyi yapar.;Tom herhangi biri söylediğimiz şeyi yapar.;24.08;56.46;51.75
+31;0.8;When do you finish work?;Ne zaman çalışmanı bitirirsin?;Ne zaman işten çıkarsın?;23.64;51.11;28.65
+32;0.8;This is how it has always been.;Bu her zaman olduğu gibi.;Bu şekilde olurdu.;11.52;17.24;12.68
+33;0.8;I wasn't aggressive enough.;Yeterince agresif değildim.;Çok yakınlık göstermediğim.;15.97;12.5;15.62
+34;0.8;You were loved by this person because of your wealth.;Servetinden dolayı bu kişi tarafından sevildin.;Bu kişiden sana maladır nedenini爱给了你;0.0;7.35;18.23
+35;0.8;This is the job you've been waiting for.;Bu beklediğin iş.;Bu senin beklediğin iş.;42.73;91.46;80.63
+36;0.8;The train is ten minutes late.;Tren on dakika gecikti.;Tren on dakika geçmişi.;42.73;75.0;68.76
+37;0.8;Tom looks like he really needs a holiday.;Tom'un gerçekten bir tatile ihtiyacı var gibi görünüyor.;Tom gibi görünen çok bir tatil ihtiyacı duyuyor.;6.74;23.15;46.45
+38;0.8;How many are there in your party, sir?;Partinizde kaç kişi var, efendim?;Seneza kaç kişi var?;28.64;55.15;35.19
+39;0.8;The fish Tom caught this afternoon was a trout.;Tom'un öğleden sonra yakaladığı balık bir alabalıktı.;Tom'ın今天下午atsedigi fish bir trout idi.;6.92;32.21;11.02
+40;0.8;I usually watch TV in the evening.;Genellikle akşamları TV izlerim.;Önümüzde TV izliyorum geceya.;12.7;20.0;15.73
+41;0.8;The company stands for free trade.;Şirket serbest ticaret anlamına gelir.;Şirket ücretsiz barınmayı temelliendiriyor.;10.4;16.95;26.74
+42;0.8;Tom just packed up and left.;Tom sadece valizini topladı ve gitti.;Tom sadece pack edip ayrıldı.;15.21;37.04;28.31
+43;0.8;What is Tom eating?;Tom ne yiyor?;Tom a睁开吃的什么？;18.39;12.82;9.73
+44;0.8;We've already hired a lawyer.;Biz zaten bir avukat tuttuk.;Önce bir avukatı hizpalasadık.;10.4;16.95;35.14
+45;0.8;Tom was a desperate fanatic.;Tom umutsuz bir fanatikti.;Tom was a desperate fanatic.;9.65;19.61;23.65
+46;0.8;Tom's dog attacked Mary.;Tom'un köpeği Mary'ye saldırdı.;Tom'un köpeği Mary'e vurdu.;23.64;76.87;61.59
+47;0.8;I don't want you to tell her.;Ona söylemeni istemiyorum.;Ona söyleme.;24.84;25.64;40.01
+48;0.8;I'm old enough to be your grandfather.;Senin deden olacak yaştayım.;Yaşına geldiğim için senin büyükelçisi olabirim.;6.57;19.23;17.83
+49;0.8;What do you think we can do to help Tom?;Tom'a yardım etmek için ne yapabileceğimizi düşünüyorsun?;Ne olabilir ki yardım etmek için Tom'a ne yapabileceğimizi düşünürüz?;19.08;83.54;73.25
+50;0.8;I would've let Tom do it.;Tom'un bunu yapmasına izin verecektim.;Tom'u yapmamış olurdum.;9.69;32.76;23.34
+51;0.8;Tom wants you to wait for Mary.;Tom Mary'yi beklemeni istiyor.;Tom sormasın sana Mary'yi de bekletmek.;8.64;61.94;35.79
+52;0.8;Tell me what you told him.;Bana ona söylediğini söyle.;Sen ona söylediğinizi belirt.;12.7;20.0;54.95
+53;0.8;I am jumping for joy.;Mutluluktan zıplıyorum.;Çırpınarak koşuyorum.;27.52;16.67;23.06
+54;0.8;All right, let's just forget it.;Pekala, sadece onu unutalım.;Okuşmak gerek, sadece unutalım.;22.96;62.5;50.06
+55;0.8;Colm is the guy who I thought saw me.;Colm beni gördüğünü düşündüğüm adamdır.;Colm kişi beni sawtığına inandığım.;10.68;25.0;16.41
+56;0.8;Tom flew to Australia last Monday.;Tom geçen pazartesi Avustralya'ya uçtu.;Tom Pazar günü Avustralya'a uçtu.;17.97;55.75;46.95
+57;0.8;I didn't actually want to do it that way.;Aslında onu bu şekilde yapmak istemedim.;Aşağıdaki şekilde yapmamı istemedin de olmadı.;7.81;14.29;51.1
+58;0.8;She loves listening to classical music.;O klasik müzik dinlemeyi seviyor.;On clásik müziği dinlemek爱情喜爱;0.0;0.0;36.37
+59;0.8;I want to say goodbye to my mother and my family.;Anneme ve aileme hoşçakal demek istiyorum.;A母亲家族i goodbye vereceğim.;7.55;7.46;9.33
+60;0.8;I wish it was easier.;Keşke kolay olsaydı.;Wish ederim o daha kolay olsa.;7.81;23.26;41.27
+61;0.8;Did you phone me?;Bana telefon ettin mi?;Didimtelefondağımı?;11.16;10.64;30.86
+62;0.8;You're a good person.;Siz iyi bir insansınız.;Bir好人personsin.;11.16;10.64;9.8
+63;0.8;I know who stole your truck.;Senin kamyonunu kimin çaldığını biliyorum.;Buzuzunun kâbuzunu bildiğim.;9.69;8.62;13.31
+64;0.8;The ship was sailing at full speed.;Yelkenli gemi tam hızda yol alıyordu.;Kız船只在全速航行。;0.0;0.0;1.82
+65;0.8;Tom is going to tell us what we need to know.;Tom, bilmemiz gereken şeyi bize söyleyecek.;Tom, bize yapmamız gerekeni anlatacak.;13.54;39.95;33.27
+66;0.8;Have you seen this yet?;Bunu görmüş müydün?;Bunu daha sonra buldun mu?;9.65;23.81;14.47
+67;0.8;It is dangerous to drink too much.;Çok fazla içmek tehlikelidir.;Yetersiz yasak içmek dangerous.;12.7;20.0;18.23
+68;0.8;Tom wears his heart on his sleeve.;Tom açık kalplidir.;Tom kendi kalbini burnuna takıyor.;9.65;23.81;19.18
+69;0.8;I tried to hide.;Gizlenmeyi denedim.;Sorun buldum.;27.52;16.67;6.02
+70;0.8;It was an exciting story and he told it well.;Heyecan verici bir hikayeydi ve o onu iyi anlattı.;Çok heyecanlı bir hikaye ve hepsi iyi anlattı.;18.04;45.05;49.5
+71;0.8;The argument is severely flawed.;Argüman ciddi şekilde kusurludur.;Argüman serbeste yalanlıktadır.;14.79;20.41;22.33
+72;0.8;"""If I didn't win, our country was finished.""""""";"""Eğer kazanmasaydım, ülkemiz mahvolacaktı.""""""";"""Elbette ki ülke kapalıydı.""";9.47;7.25;14.91
+73;0.8;Dan paid Linda a visit at her office.;Dan Linda'ya ofisinde bir ziyarette bulundu.;Dan, Linda'in ofisinde ziyaret etti.;8.64;41.33;44.14
+74;0.8;If I'd known that Tom was in the hospital, I'd have visited him.;Tom'un hastanede olduğunu bilseydim onu ​​ziyaret ederdim.;Eğer Tom'u hastane olanı biliyordum, öne çıkmış olurum.;4.2;23.02;25.3
+75;0.8;Tom doesn't think Mary is at home.;Tom Mary'nin evde olduğunu düşünmüyor.;Tom düşünüyor ki Mary eve değil.;7.81;18.99;26.85
+76;0.8;Tom sat in the shade.;Tom gölgede oturdu.;Tom karanlıkta oturdu.;35.36;63.89;35.75
+77;0.8;Where was the princess imprisoned?;Prenses nerede hapsedildi?;Princesinden hangisini sorguluyoruz?;15.97;12.5;14.23
+78;0.8;I boarded the plane.;Ben uçağa bindim.;Avuçattım.;18.39;13.16;11.19
+79;0.8;Did you see him go aboard?;Onun gemiye binişini gördün mü?;Geri sayım yap只知道了;0.0;0.0;3.36
+80;0.8;The first day of the year began with noise.;Yılın ilk günü gürültü ile başladı.;İkiyüncü günü sesle başladı.;15.85;37.58;38.05
+81;0.8;Tom seems to like the brandy.;Tom brendiden hoşlanıyor gibi görünüyor.;Tom görünüp brandya sever.;10.4;16.95;21.16
+82;0.8;Tom slept on the inflatable mattress.;Tom şişme yatak üzerinde uyudu.;Tom inflatif matras üzerinde uyundu.;10.68;25.0;43.95
+83;0.8;We cannot go into the studio.;Biz stüdyoya gidemeyiz.;Stüdyoyu gidemeyiz.;39.43;48.08;60.17
+84;0.8;Tom wrote a book on that subject.;Tom bu konuda bir kitap yazdı.;Tom, o konuda bir kitap yazdı.;54.11;82.94;81.76
+85;0.8;This is beautiful, and that is also beautiful.;Bu güzel ve o da güzel.;Bu güzel ve o da güzel.;100.0;99.85;100.0
+86;0.8;The shopkeeper urged me to buy it.;Satıcı onu almam için ısrar etti.;Çalışkanın beni satmaya yönlendirdi.;7.16;7.35;13.32
+87;0.8;There's no cure for death.;Ölüme çare yok.;Şiddetine son bululamaz death.;10.68;12.2;7.38
+88;0.8;We don't even know where Tom is.;Tom'un nerede olduğunu bile bilmiyoruz.;Biz Tomun nerede olduğunu bilemiyoruz.;17.97;32.76;74.26
+89;0.8;May I draw the curtains?;Perdeleri çekebilir miyim?;Kaçık yapabiliyor olmam?;15.97;12.5;14.51
+90;0.8;Don't go over there.;Oraya gitmeyin.;Yukarıda gitme.;27.52;16.67;32.41
+91;0.8;According to the Bible, the pelican fed its chicks with its own blood.;İncil'e göre, pelikan civcivlerini kendi kanıyla besledi.;Bible'de, pençel saygısının oğlu için kendisinin karnından suyu verdiğini söylenir.;4.03;13.27;21.82
+92;0.8;I was trying to get Tom to help us.;Ben Tom'u bize yardım ettirmeye çalışıyordum.;Sabahat Tom'a yardım etmek için çabaladım.;7.81;35.07;26.72
+93;0.8;Shouldn't Tom be in Boston this week?;Tom'un bu hafta Boston'da olmaması mı gerek?;Tom Boston this week olmalı değil mi?;5.52;12.93;22.53
+94;0.8;Do you plan on going swimming with us this afternoon?;Bu öğleden sonra bizimle yüzmeye gitmeyi planlıyor musun?;Neredeyse bu gün öğleninde siz de swimming yapmakla birlikte planlıyor musunuz?;4.03;16.13;37.64
+95;0.8;My radio is broken.;Radyom bozuk.;Radio benim bozuldu.;15.97;16.13;31.87
+96;0.8;The statement is not wholly true.;İfade tamamen gerçek değil.;Değil de ifade true tamamıyla değil.;13.13;36.06;40.66
+97;0.8;Where is my umbrella?;Şemsiyem nerede?;İşte benim bahçem nerede?;21.36;58.59;49.01
+98;0.8;I bet Tom could help you do that.;Tom'un bunu yapmana yardım edebileceğinden eminim.;Aramak zannediyorum Tom sana bu yapmayı yapabilsene.;5.52;11.24;23.34
+99;0.8;It looks like Tom isn't going to help us.;Tom bize yardım etmeyecek gibi görünüyor.;"Özür dilerim, verilen İngiliz cümlemleri Türkçe'ye çevirmemiz gereken doğru cümleniz şu şekildedir:
+
+Tom bize olmayan yardımcı olmayı planlıyor.";4.02;29.72;24.68
+100;0.8;President Polk was old, tired and in poor health.;Başkan Polk yaşlı, yorgun ve hastaydı.;Polk cumhurbaşkanı yaşlı, usulsüz ve kötü sağlığıyla geri döndü.;9.43;44.82;28.32
+1;1.5;I have to go to sleep.;Yatmaya gitmek zorundayım.;Onunpa uyumam gerekiyor.;15.97;12.5;13.54
+2;1.5;Tom didn't seem to remember where Mary lived.;Tom Mary'nin nerede yaşadığını hatırlıyor gibi görünmüyordu.;Tom görünümde Mary'yi kim olduğuyla ilgilenmedi.;6.77;31.88;20.27
+3;1.5;Are you the new teacher?;Sen yeni öğretmen misin?;Yeni öğretmenünüzüz?;14.13;20.83;48.1
+4;1.5;I haven't heard from them.;Onlardan haber almadım.;Onlardan haber gelmedi.;35.36;63.89;60.39
+5;1.5;Tom kept his distance.;Tom yüz vermedi.;Tom uzak kalmaya devam etti.;9.65;23.81;18.14
+6;1.5;Do you think you'll be able to drive a car when you are eighty years old?;Seksen yaşındayken araba kullanabileceğini düşünüyor musun?;Imagine you ölmüşsün! 80 yaşında araba yardımıyla yürüyebilir misin?;4.46;13.51;25.24
+7;1.5;We were all scared shitless.;Hepimizin korkudan ödü patladı.;Herkes korku sarhoşluğuna kapılmıştı.;10.68;10.0;17.02
+8;1.5;I think you should tell Tom that you love him.;Onu sevdiğini Tom'a söylemen gerektiğini düşünüyorum.;思你应该告诉你爱他。;0.0;0.0;0.0
+9;1.5;Tom shouldn't say things like that to Mary.;Tom Mary'ye öyle şeyler söylememeli.;Tom Mary'a böyle şeyleri söylememelik.;9.65;46.88;71.67
+10;1.5;Would you like to see them?;Onları görmek ister misiniz?;Onları görmek ister misiniz?;100.0;99.6;100.0
+11;1.5;We never told anybody about what happened.;Neler olduğunu hiç kimseye söylemedik.;Herkesimizin buna dair bir şeyin var olduğunu bilmediğimizi söylediğimizi söylemedik.;8.3;39.32;43.64
+12;1.5;This is a lot harder than I thought it would be.;Bu düşündüğümden daha zor;Bunu duymuşum kadar zordu düşünüyordum.;0.0;0.0;27.03
+13;1.5;If you want that, you can have it.;İstiyorsan ona sahip olabilirsin.;Eğer o istiyorsan, alabilirsin.;8.12;9.8;56.46
+14;1.5;He lived in Iceland very long.;Uzun süre İzlanda'da yaşadı.;Onu Islahoma çok uzun bir süre yaşadı.;12.22;44.45;32.05
+15;1.5;Why did you want to buy them?;Neden onları satın almak istedin?;Neden onları satın almak istediniz?;53.73;80.67;95.34
+16;1.5;May I use your dictionary?;Sözlüğünü kullanabilir miyim?;Üzülmemelisin, dosyanızı kullanabilirim mı?;8.12;11.9;41.01
+17;1.5;Tom knew better than to say such a thing.;Tom böyle bir şeyi söylemekten daha iyisini biliyordu.;Tom, bu tür bir şey云不说，云自圓。不可說，說了也白說。不可言，言中見其難。不可明言，明言則人爭論。;5.85;9.8;10.92
+18;1.5;Tom didn't show up for the appointment.;Tom randevuya gelmedi.;Tom önseydi arama saatinden.;12.7;24.39;18.66
+19;1.5;That is a beautiful place.;Orası güzel bir yerdir.;İşte bir güzel yer.;14.06;30.0;26.66
+20;1.5;Tom is kind and generous.;Tom nazik ve cömerttir.;Tom is kind and generous.;9.65;19.61;13.42
+21;1.5;Tom is learning how to defend himself.;Tom kendini nasıl savunacağını öğreniyor.;Tom anlaşılan kendini korumaya nasıl öğreniyormuş.;9.29;32.79;42.9
+22;1.5;Did you paint this?;Bunu boyadın mı?;画いた了吗？;0.0;0.0;0.0
+23;1.5;I suggested that we go fishing.;Balık tutmaya gitmemizi önerdim.;Suggestion ederek yaptığım ifade: Çıpta fishing oynamayı yapalım.;4.2;9.09;17.43
+24;1.5;Tom has lots of time.;Tom'un çok zamanı var.;Tom çok zamanı vardır.;23.64;46.42;64.38
+25;1.5;He whose two days are equal, is a loser.;İki günü eşit olan zarardadır.;İki günü eşit olan, kaybedici.;43.47;79.34;54.87
+26;1.5;That can't be denied.;Bu inkâr edilemez.;Belirtmez bile.;19.72;12.82;18.77
+27;1.5;This is no place for me! I was not born for work.;Burası bana göre değil! Ben çalışmak için doğmadım.;Bu yerimde değil! Çalışmada yokum!;8.56;10.31;26.43
+28;1.5;A boy was giving out newspapers in the rain.;Bir çocuk, yağmur altında gazeteleri dağıtıyordu.;Bir little kahveyi yağmurunu içinde晚报ievdi.;6.92;12.82;18.61
+29;1.5;We need to be very quiet.;Çok sessiz olmalıyız.;Neşeli tutulmamalıyız.;19.72;12.82;36.28
+30;1.5;Tom does everything we tell him to do.;Tom ona yapmasını söylediğimiz her şeyi yapar.;Tom herseyi yaparız buyurumuzda tutulması.;6.92;12.82;27.89
+31;1.5;When do you finish work?;Ne zaman çalışmanı bitirirsin?;Kolay工作任务完成時？;0.0;0.0;1.38
+32;1.5;This is how it has always been.;Bu her zaman olduğu gibi.;Bu şekilde olmuşdur.;11.52;17.24;13.24
+33;1.5;I wasn't aggressive enough.;Yeterince agresif değildim.;Acağız yeterli olmadım.;15.97;12.5;13.43
+34;1.5;You were loved by this person because of your wealth.;Servetinden dolayı bu kişi tarafından sevildin.;Bu kişiden sana mal olarak sevilmişsisin.;6.57;14.29;24.72
+35;1.5;This is the job you've been waiting for.;Bu beklediğin iş.;Bu senin beklediğin iş.;42.73;91.46;80.63
+36;1.5;The train is ten minutes late.;Tren on dakika gecikti.;"Giyimli otomobil 10 dakika aşkı yapmıştır. (Incorrect translation, as it's not related to the train.) 
+
+The correct translation would be:
+
+Tren 10 dakika aşkı yapmıştır.";1.53;19.23;17.36
+37;1.5;Tom looks like he really needs a holiday.;Tom'un gerçekten bir tatile ihtiyacı var gibi görünüyor.;Tom gibi görünen gerçekten bir holidays gerekli gibi baki.;9.98;34.13;42.31
+38;1.5;How many are there in your party, sir?;Partinizde kaç kişi var, efendim?;Öğlencenizde kaç kişi var?;28.64;55.15;52.2
+39;1.5;The fish Tom caught this afternoon was a trout.;Tom'un öğleden sonra yakaladığı balık bir alabalıktı.;Tom'ın bugün öğleden sonra yakaladığı atalıl bir turşudü.;20.16;62.84;55.67
+40;1.5;I usually watch TV in the evening.;Genellikle akşamları TV izlerim.;Çalışmalarımda sabah uyandıktan sonra tv izlerim.;13.13;56.62;27.4
+41;1.5;The company stands for free trade.;Şirket serbest ticaret anlamına gelir.;Firma demiroğ贸易をstands for无条件です;0.0;0.0;9.71
+42;1.5;Tom just packed up and left.;Tom sadece valizini topladı ve gitti.;Tom sadece kaptıktı ve gitmiş.;16.34;45.74;37.98
+43;1.5;What is Tom eating?;Tom ne yiyor?;Tom yemini nedir?;19.0;25.0;20.59
+44;1.5;We've already hired a lawyer.;Biz zaten bir avukat tuttuk.;Kamu hukimiye yapmışızdır.;9.69;8.62;8.36
+45;1.5;Tom was a desperate fanatic.;Tom umutsuz bir fanatikti.;Tom was a desperate fanatic.;9.65;19.61;23.65
+46;1.5;Tom's dog attacked Mary.;Tom'un köpeği Mary'ye saldırdı.;Tom'un köpeği Mary'e vurdu.;23.64;76.87;61.59
+47;1.5;I don't want you to tell her.;Ona söylemeni istemiyorum.;Ona bile belirtme kafatayı.;12.7;24.39;13.38
+48;1.5;I'm old enough to be your grandfather.;Senin deden olacak yaştayım.;Yaşum senin büyükannenin yaşına kadar büyüdü.;6.57;19.23;18.22
+49;1.5;What do you think we can do to help Tom?;Tom'a yardım etmek için ne yapabileceğimizi düşünüyorsun?;Nasırlarak, ne yapabiliriz Tom'a yardımcı olmak için?;6.74;50.61;40.01
+50;1.5;I would've let Tom do it.;Tom'un bunu yapmasına izin verecektim.;Tom'u yapmış olurdum.;9.69;32.76;20.13
+51;1.5;Tom wants you to wait for Mary.;Tom Mary'yi beklemeni istiyor.;Tom sana Mary'yi bekletmesini ister.;10.68;62.82;54.24
+52;1.5;Tell me what you told him.;Bana ona söylediğini söyle.;Sen onunla söylediğinizi söyle.;21.36;37.5;64.01
+53;1.5;I am jumping for joy.;Mutluluktan zıplıyorum.;Gerçek havalanıyorum.;27.52;16.67;26.84
+54;1.5;All right, let's just forget it.;Pekala, sadece onu unutalım.;Oraya gidelim, bunu unutalım.;17.97;42.59;41.74
+55;1.5;Colm is the guy who I thought saw me.;Colm beni gördüğünü düşündüğüm adamdır.;Colm beni görmek thought gördüğüm kişidir.;14.54;41.89;41.54
+56;1.5;Tom flew to Australia last Monday.;Tom geçen pazartesi Avustralya'ya uçtu.;Tom Pazar günü Australia'ya uçtu.;17.97;60.5;41.52
+57;1.5;I didn't actually want to do it that way.;Aslında onu bu şekilde yapmak istemedim.;Aşağı方案로 yapmak istememediğim gibi没有想这么做;7.55;7.46;37.4
+59;1.5;I want to say goodbye to my mother and my family.;Anneme ve aileme hoşçakal demek istiyorum.;Mama ve ailenime再见하고 싶다.;8.52;14.71;15.37
+60;1.5;I wish it was easier.;Keşke kolay olsaydı.;Wishte daha kolay olsun.;12.7;24.39;36.99
+61;1.5;Did you phone me?;Bana telefon ettin mi?;Telefonda senim mı?;12.44;10.2;26.22
+62;1.5;You're a good person.;Siz iyi bir insansınız.;Sabır vartanisin.;14.13;10.42;11.38
+63;1.5;I know who stole your truck.;Senin kamyonunu kimin çaldığını biliyorum.;Özünde kitap arabasını kaçıyan kişi öngörebilirim.;6.57;8.2;16.71
+64;1.5;The ship was sailing at full speed.;Yelkenli gemi tam hızda yol alıyordu.;Geliblettirilmiş hızda yolculuk yapıyordu.;8.52;14.71;38.88
+65;1.5;Tom is going to tell us what we need to know.;Tom, bilmemiz gereken şeyi bize söyleyecek.;Tom, bize yapmamız gerekeni bildirecek.;13.54;39.95;41.88
+66;1.5;Have you seen this yet?;Bunu görmüş müydün?;bunu schon musun?;15.97;25.0;10.37
+67;1.5;It is dangerous to drink too much.;Çok fazla içmek tehlikelidir.;Üzrecessive içmek tehlikeli olur.;12.7;20.0;51.44
+68;1.5;Tom wears his heart on his sleeve.;Tom açık kalplidir.;Tom kula kal bindingsı kendine serbest tutar.;6.57;22.73;19.12
+69;1.5;I tried to hide.;Gizlenmeyi denedim.;Dişileyim denedim.;55.03;62.5;44.78
+70;1.5;It was an exciting story and he told it well.;Heyecan verici bir hikayeydi ve o onu iyi anlattı.;Çok pek hoşuna gittiğinde bir rastlantı ve o an恰好恰說恰了。;9.44;25.56;15.31
+71;1.5;The argument is severely flawed.;Argüman ciddi şekilde kusurludur.;Mücade严重ず弱です。;0.0;0.0;3.78
+72;1.5;"""If I didn't win, our country was finished.""""""";"""Eğer kazanmasaydım, ülkemiz mahvolacaktı.""""""";“Akla gelmezsek, ülke kaybedilirdi.”;5.09;7.14;13.52
+73;1.5;Dan paid Linda a visit at her office.;Dan Linda'ya ofisinde bir ziyarette bulundu.;Dan, Linda'nın ofisinde ziyaret etti.;8.64;41.33;43.9
+74;1.5;If I'd known that Tom was in the hospital, I'd have visited him.;Tom'un hastanede olduğunu bilseydim onu ​​ziyaret ederdim.;Eğer Tom hastane沙发上 olmasaydı, ona ziyaret etmemiyeceği anlamına gelirdi.;3.75;13.64;29.75
+75;1.5;Tom doesn't think Mary is at home.;Tom Mary'nin evde olduğunu düşünmüyor.;Tom düşünüyor ki Mary eve değmiştir.;7.81;18.99;26.7
+76;1.5;Tom sat in the shade.;Tom gölgede oturdu.;Tom kocakapma altında oturdu.;23.64;62.33;34.11
+77;1.5;Where was the princess imprisoned?;Prenses nerede hapsedildi?;Krönüsü nerde waslanıldı?;15.97;12.5;12.79
+78;1.5;I boarded the plane.;Ben uçağa bindim.;Planayı Boardredim.;19.72;12.82;16.81
+79;1.5;Did you see him go aboard?;Onun gemiye binişini gördün mü?;Nerede onun boarding etmeğini见った了吗？;0.0;8.47;15.79
+80;1.5;The first day of the year began with noise.;Yılın ilk günü gürültü ile başladı.;İkişimizin sabahı çığlıklayarak başladı.;14.32;27.57;24.07
+81;1.5;Tom seems to like the brandy.;Tom brendiden hoşlanıyor gibi görünüyor.;Tom görünüşe göre kıymetli şarabın aşık olduğunu gibi görünüyor.;16.78;58.59;40.59
+82;1.5;Tom slept on the inflatable mattress.;Tom şişme yatak üzerinde uyudu.;Tom inplanik yatmakta yattı.;10.4;16.95;14.68
+83;1.5;We cannot go into the studio.;Biz stüdyoya gidemeyiz.;Não华尔可去スタジオ에 들어갈 수 없습니다。;0.0;0.0;0.79
+84;1.5;Tom wrote a book on that subject.;Tom bu konuda bir kitap yazdı.;Tom, o konuda bir kitabı yazdı.;16.52;62.82;65.62
+85;1.5;This is beautiful, and that is also beautiful.;Bu güzel ve o da güzel.;Bu güzel ve o da güzel.;100.0;99.85;100.0
+86;1.5;The shopkeeper urged me to buy it.;Satıcı onu almam için ısrar etti.;Pagoğunu onumuzun satmasına davet etti.;13.74;27.17;19.25
+87;1.5;There's no cure for death.;Ölüme çare yok.;Üründe yara yok.;31.95;46.88;21.54
+88;1.5;We don't even know where Tom is.;Tom'un nerede olduğunu bile bilmiyoruz.;Hiçbirşey bilmiyoruz Tomun burası.;10.4;12.99;31.32
+89;1.5;May I draw the curtains?;Perdeleri çekebilir miyim?;İmparatorluğumu çamurlarını sıfırlamak isterim?;10.68;12.2;11.49
+90;1.5;Don't go over there.;Oraya gitmeyin.;不上去.;30.33;17.24;2.08
+91;1.5;According to the Bible, the pelican fed its chicks with its own blood.;İncil'e göre, pelikan civcivlerini kendi kanıyla besledi.;Bible'deki belirtisi gören pelikan sivri自身feeding its chicks with its own blood.;4.03;13.27;23.52
+92;1.5;I was trying to get Tom to help us.;Ben Tom'u bize yardım ettirmeye çalışıyordum.;Üzamanı bize yardım etmek için Tom'a istiyordum.;12.22;49.01;46.75
+93;1.5;Shouldn't Tom be in Boston this week?;Tom'un bu hafta Boston'da olmaması mı gerek?;Tom Boston'u bu hafta olmalı değil mi?;12.22;43.31;38.36
+94;1.5;Do you plan on going swimming with us this afternoon?;Bu öğleden sonra bizimle yüzmeye gitmeyi planlıyor musun?;Sen bu ayda öğlen weşine ile gittikten mıplanasın?;4.77;11.11;18.42
+95;1.5;My radio is broken.;Radyom bozuk.;Radiomun yaralanmış.;27.52;16.67;15.45
+96;1.5;The statement is not wholly true.;İfade tamamen gerçek değil.;Değil ki ifade tam olarak doğru değildir.;5.52;18.87;32.49
+97;1.5;Where is my umbrella?;Şemsiyem nerede?;İçiminde nerede gömlemin?;19.0;32.26;30.8
+98;1.5;I bet Tom could help you do that.;Tom'un bunu yapmana yardım edebileceğinden eminim.;Çok probably Tom sana bu yapabilirdi.;6.57;11.36;15.17
+99;1.5;It looks like Tom isn't going to help us.;Tom bize yardım etmeyecek gibi görünüyor.;Patlıca Tom'a yardım etmeyecek sehen.;15.21;44.45;42.12
+100;1.5;President Polk was old, tired and in poor health.;Başkan Polk yaşlı, yorgun ve hastaydı.;Polk Başkanı yaşlı, yıpranmış ve zehri bol saludalmıştır.;10.55;45.37;35.22

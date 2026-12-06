@@ -1,0 +1,18 @@
+﻿id;type;temperature;source;reference;prediction;BLEU;METEOR;chrF
+31;existing;0.2;When do you finish work?;Ne zaman çalışmanı bitirirsin?;Ne zaman işten çıkarsın?;23.64;51.11;28.65
+16;existing;0.2;May I use your dictionary?;Sözlüğünü kullanabilir miyim?;Köyümüzün sözlüğüne kullanabilir miyim?;39.76;71.82;76.1
+9;existing;0.2;Tom shouldn't say things like that to Mary.;Tom Mary'ye öyle şeyler söylememeli.;Tom Mary'ye böyle şeyleri söylememelidir.;17.97;60.5;76.85
+36;existing;0.2;The train is ten minutes late.;Tren on dakika gecikti.;Trainın on dakika geç kaldığı.;17.97;50.11;49.75
+69;existing;0.2;I tried to hide.;Gizlenmeyi denedim.;Onu saklayabilmek için çabaladım.;10.68;15.62;11.52
+31;existing;1.5;When do you finish work?;Ne zaman çalışmanı bitirirsin?;Kolay工作任务完成時？;0.0;0.0;1.38
+16;existing;1.5;May I use your dictionary?;Sözlüğünü kullanabilir miyim?;Üzülmemelisin, dosyanızı kullanabilirim mı?;8.12;11.9;41.01
+9;existing;1.5;Tom shouldn't say things like that to Mary.;Tom Mary'ye öyle şeyler söylememeli.;Tom Mary'a böyle şeyleri söylememelik.;9.65;46.88;71.67
+36;existing;1.5;The train is ten minutes late.;Tren on dakika gecikti.;"Giyimli otomobil 10 dakika aşkı yapmıştır. (Incorrect translation, as it's not related to the train.) 
+
+The correct translation would be:
+
+Tren 10 dakika aşkı yapmıştır.";1.53;19.23;17.36
+69;existing;1.5;I tried to hide.;Gizlenmeyi denedim.;Dişileyim denedim.;55.03;62.5;44.78
+101;unseen;0.8;My sister reads a book every evening.;Kız kardeşim her akşam kitap okur.;Ağam her günde bir kitap okur.;26.27;53.57;39.18
+102;unseen;0.8;The server rejected the connection request.;Sunucu bağlantı isteğini reddetti.;Sunucu bağlantı talebi için reddedildi.;17.97;50.11;52.54
+103;unseen;0.8;Don't judge a book by its cover.;Bir kitabı kapağına göre yargılama.;Kitabın kapağına göre bir okuyun bağrancı olma.;12.22;50.91;47.0
